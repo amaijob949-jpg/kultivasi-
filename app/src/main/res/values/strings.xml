@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Xianxia: Immortality</string>
+    <string name="game_title_main">XIANXIA</string>
+    <string name="game_title_sub">PATH OF IMMORTALITY</string>
+    <string name="menu_new_game">Permainan Baru</string>
+    <string name="menu_continue">Lanjutkan</string>
+    <string name="menu_settings">Pengaturan</string>
+    <string name="menu_exit">Keluar</string>
+</resources>

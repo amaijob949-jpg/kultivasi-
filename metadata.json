@@ -1,0 +1,6 @@
+{
+  "name": "Xianxia: Immortality",
+  "description": "Game 3D Action RPG Kultivasi Open World bertema Xianxia dengan sistem 10 alam kultivasi, pertarungan real-time, sekte, alkimia, dan penyimpanan lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
